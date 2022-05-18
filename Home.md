@@ -1,1 +1,1 @@
-“Many of life’s failures are people who did not realize how close they were to success when they gave up.”– Thomas A. Edison
+“You only live once, but if you do it right, once is enough.” 
